@@ -40,7 +40,9 @@
     <div class="split">
       <div class="reveal">
         <h2>Two plans.<br>The same app.</h2>
-        <p class="aside">Both plans need your own provider API key. Your provider’s rates and usage limits apply.</p>
+        <p class="aside" id="limits"><strong>How does usage work?</strong> Sign in with Google for AI. Each plan has a monthly limit in DeepSeek-equivalent tokens. Other models count at different rates for prompts and replies.</p>
+        <p class="aside">Your account and IP address each have a limit. People on the same network may share an IP balance. When either runs out, AI pauses until the first day of the next month at 00:00 UTC. Check both balances in Settings &gt; Profile.</p>
+        <p class="aside">Models depend on provider availability. A Pro licence links to the first Google account that uses it.</p>
         <p class="aside"><strong>What counts as a step?</strong> Each time the AI decides what to do next, it can take several actions in one step, like reading two files together. The limit depends on your effort setting. If Koder pauses at the limit, type “continue” to resume.</p>
       </div>
       <div class="plans">
@@ -50,7 +52,7 @@
             <h3>Free</h3>
             <p>Ask questions and approve each edit.</p>
             <p class="sum">$0</p>
-            <p>No licence key needed</p>
+            <p>100M tokens per month</p>
           </div>
           <div class="price-rest">
             <ul>
@@ -73,7 +75,7 @@
             <h3>Pro</h3>
             <p>Plan changes and run tests.</p>
             <p class="sum">$3</p>
-            <p>Requires a Pro licence key</p>
+            <p>250M tokens per month</p>
           </div>
           <div class="price-rest">
             <ul>
@@ -86,7 +88,7 @@
               <li><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 7.5 3 3 6-7"/></svg><span>Custom rules</span></li>
             </ul>
             <a class="btn light" href="download.html">Download Koder</a>
-            <p class="foot">Online checkout is not available yet.</p>
+            <p class="foot">Requires a Pro licence. Online checkout is unavailable.</p>
           </div>
         </article>
       </div>
@@ -122,9 +124,9 @@
       <div>
         <h2>Download</h2>
         <ul>
-          <li><a href="https://github.com/dandysuper/koder/releases/download/v1.4.0/Koder-1.4.0-windows-x64.zip" download>Windows</a></li>
-          <li><a href="https://github.com/dandysuper/koder/releases/download/v1.4.0/Koder-1.4.0-mac-apple-silicon.zip" download>Mac, Apple silicon</a></li>
-          <li><a href="https://github.com/dandysuper/koder/releases/download/v1.4.0/Koder-1.4.0-mac-intel.zip" download>Mac, Intel</a></li>
+          <li><a href="https://github.com/dandysuper/koder/releases/download/v1.5.0/Koder-1.5.0-windows-x64.zip" download>Windows</a></li>
+          <li><a href="https://github.com/dandysuper/koder/releases/download/v1.5.0/Koder-1.5.0-mac-apple-silicon.zip" download>Mac, Apple silicon</a></li>
+          <li><a href="https://github.com/dandysuper/koder/releases/download/v1.5.0/Koder-1.5.0-mac-intel.zip" download>Mac, Intel</a></li>
         </ul>
       </div>
       <div>
@@ -139,7 +141,7 @@
         <h2>Setup</h2>
         <ul>
           <li><a href="download.html#unsigned">Checking your download</a></li>
-          <li><a href="download.html#connect">Adding your API key</a></li>
+          <li><a href="download.html#connect">Signing in with Google</a></li>
         </ul>
       </div>
     </div>

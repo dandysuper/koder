@@ -258,7 +258,10 @@ h3 { font-size: 21px; font-weight: 550; letter-spacing: -.03em; line-height: 1.4
 
 /* Plans */
 .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.plans.three { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 40px; }
+.aside-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; }
 .aside { margin-top: 16px; max-width: 27em; font-size: 13px; line-height: 1.45; }
+.aside-grid .aside { margin-top: 0; max-width: 34em; }
 .price {
   position: relative;
   display: flex;
@@ -272,6 +275,7 @@ h3 { font-size: 21px; font-weight: 550; letter-spacing: -.03em; line-height: 1.4
 .price > svg { position: absolute; right: -30px; bottom: -44px; width: 240px; height: 225px; color: rgb(31 31 31 / 20%); }
 .price-top { padding: 34px 24px 28px; background: #2a2a2a; }
 .price.pro .price-top { background: var(--amber); color: #000; }
+.price.max .price-top { background: var(--black); color: #fff; border-bottom: 2px solid var(--amber); }
 .price h3 { font-size: 22px; font-weight: 700; letter-spacing: -.01em; line-height: 1; }
 .price p { font-size: 13px; color: inherit; }
 .price-top p { margin-top: 8px; opacity: .78; }
@@ -325,6 +329,7 @@ h3 { font-size: 21px; font-weight: 550; letter-spacing: -.03em; line-height: 1.4
   .opening-row, .split { grid-template-columns: minmax(0, 1fr); }
   .actions { justify-self: start; }
   .builds { grid-template-columns: 1fr; }
+  .plans.three, .aside-grid { grid-template-columns: 1fr; }
   .builds p { min-height: 0; }
   .bottom-grid { grid-template-columns: 1fr 1fr; }
   .closing { padding-block: 96px; }
